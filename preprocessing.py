@@ -7,3 +7,4 @@ def preprocess_data(df):
     df = pd.get_dummies(df, columns=['Sex', 'Embarked'], drop_first=True)
 
     return df
+print("preprocessing done")
